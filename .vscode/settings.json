@@ -1,3 +1,4 @@
 {
-    "cmake.sourceDirectory": "G:/DSA/C++/Web_Server"
+    "cmake.sourceDirectory": "G:/DSA/C++/Web_Server",
+    "C_Cpp.errorSquiggles": "enabled"
 }
